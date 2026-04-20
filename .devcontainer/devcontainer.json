@@ -1,0 +1,7 @@
+{
+  "name": "Windows-Gamer",
+  "image": "mcr.microsoft.com/devcontainers/universal:latest",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:1": {}
+  }
+}
